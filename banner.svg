@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240">
+<defs>
+<linearGradient id="bg"><stop stop-color="#081429"/><stop offset="1" stop-color="#123956"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#70dded" opacity=".22"/></pattern>
+</defs>
+<rect width="1000" height="240" rx="20" fill="url(#bg)"/>
+<path fill="url(#grid)" d="M580 0h420v240H580z"/>
+<g font-family="monospace" fill="#64f5cf" font-size="17" letter-spacing="3"><text x="54" y="61">&gt;_  @vivekkontham</text></g>
+<g font-family="Arial,sans-serif"><text x="51" y="137" font-weight="700" font-size="67" fill="#fafcff">Vivek Kontham</text><text x="54" y="187" fill="#b2d8f6" font-size="25">DevSecOps  ·  Application security</text></g>
+<g stroke="#57e8cc" fill="none" stroke-width="3" stroke-linejoin="round">
+<path opacity=".55" d="M610 120h360M664 120l50-50h155l50 50M664 120l50 50h155l50-50"/>
+<g fill="#10243e"><circle cx="664" cy="120" r="8"/><circle cx="919" cy="120" r="8"/><circle cx="714" cy="70" r="5"/><circle cx="869" cy="170" r="5"/>
+<path d="M792 38l68 27v48q0 52-68 89-68-37-68-89V65z"/></g>
+<path d="M763 117l20 20 39-44" stroke-width="9" stroke-linecap="round"/></g></svg>
